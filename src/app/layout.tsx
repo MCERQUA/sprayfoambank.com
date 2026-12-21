@@ -51,8 +51,6 @@ const orgSchema = {
   description:
     "A resource hub covering the real cost, tax credits, rebates, and financing options for spray foam insulation projects — connecting homeowners to vetted installers. Backed by Contractors Choice Agency. Not a financial institution.",
   url: site.url,
-  telephone: site.phoneDigits,
-  email: site.email,
   address: {
     "@type": "PostalAddress",
     streetAddress: site.address.street,

@@ -3,9 +3,6 @@ export const site = {
   tagline: "Your Resource for Spray Foam Insulation Costs, Credits & Financing",
   domain: "sprayfoambank.com",
   url: "https://www.sprayfoambank.com",
-  phone: "844-967-5247",
-  phoneDigits: "+18449675247",
-  email: "josh@contractorschoiceagency.com",
   address: {
     street: "12220 E Riggs Rd",
     city: "Chandler",

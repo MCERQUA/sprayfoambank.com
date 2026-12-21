@@ -41,10 +41,6 @@ export function CTA({
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </Link>
             </MagneticHover>
-
-            <a href={`tel:${site.phoneDigits}`} className="text-white/90 hover:text-white transition-colors font-medium cursor-pointer">
-              Or call {site.phone}
-            </a>
           </div>
         </FadeIn>
       </div>

@@ -20,7 +20,7 @@ const steps = [
 export default function GetAQuotePage() {
   return (
     <main>
-      <Navbar businessName={site.businessName} phone={site.phone} />
+      <Navbar businessName={site.businessName} />
 
       <section className="pt-36 pb-10 md:pt-44 bg-muted/40">
         <div className="max-w-4xl mx-auto px-4 md:px-6 text-center">
@@ -51,11 +51,6 @@ export default function GetAQuotePage() {
                   </li>
                 ))}
               </ol>
-              <p className="mt-8 text-sm text-muted-foreground">
-                Prefer to skip the form? Call{" "}
-                <a href={`tel:${site.phoneDigits}`} className="text-primary font-semibold">{site.phone}</a>{" "}
-                directly.
-              </p>
             </FadeIn>
           </div>
           <div className="lg:col-span-3">
