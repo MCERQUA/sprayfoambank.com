@@ -10,7 +10,7 @@ const steps = [
   {
     number: "02",
     title: "Check What You Might Get Back",
-    text: "Learn what the federal tax credit and local rebate programs actually cover for your project.",
+    text: "Learn what local rebate programs actually cover for your project.",
   },
   {
     number: "03",

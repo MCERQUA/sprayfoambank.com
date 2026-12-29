@@ -116,52 +116,41 @@ export const topicContent: Record<string, TopicContent> = {
     heroImage: "/images/topic-tax-credit.jpg",
     heroImageAlt: "Paperwork in a home-office tax-planning context",
     intro: [
-      "The federal Energy Efficient Home Improvement Credit can cover a portion of insulation costs — but the specifics (exact percentages, dollar caps, and eligibility rules) can change from year to year. Here's how the credit generally works, explained plainly. This is not tax advice — verify current-year details with a tax professional or IRS.gov before filing.",
+      "The federal Energy Efficient Home Improvement Credit has ended. It does not apply to property placed in service after December 31, 2025. This page explains what the credit was. It is not tax advice.",
     ],
     sections: [
       {
-        heading: "The General Mechanism",
+        heading: "What the Credit Was",
         paragraphs: [
-          "The credit has generally worked by covering a percentage of the cost of qualifying energy-efficiency home improvements — including insulation materials — up to an annual dollar cap, claimed on your federal tax return for the year the work was completed. It's a tax credit (reduces the tax you owe), not a rebate paid at the time of purchase.",
+          "The credit covered a percentage of the cost of qualifying energy-efficiency home improvements — including insulation materials — up to an annual dollar cap, claimed on the federal tax return for the year the work was completed. It was a tax credit, not a rebate paid at the time of purchase.",
         ],
       },
       {
-        heading: "What Has Typically Qualified",
+        heading: "What This Means for a New Project",
         paragraphs: [
-          "Insulation materials that meet relevant energy-efficiency criteria have generally qualified, including spray foam insulation, when properly documented. Installation labor cost eligibility and specific product certification requirements have varied by year — this is exactly the kind of detail worth confirming for the current tax year rather than assuming it matches a prior year's rules.",
+          "Do not count this credit when you budget a spray foam project now. Utility and state rebate programs are separate and vary by location.",
         ],
       },
       {
-        heading: "What You Need to Document",
+        heading: "If Your Work Was Done by the End of 2025",
         paragraphs: [
-          "Keep your itemized invoice showing material costs, any manufacturer certification statements for the products used, and proof of the work being completed in the tax year you're claiming. Your installer should be able to provide documentation — ask for it as part of the project, not after the fact when you're filing.",
-        ],
-      },
-      {
-        heading: "Why We're Not Giving You a Specific Number",
-        paragraphs: [
-          "Tax credit percentages, annual caps, and eligibility rules are set by federal law and can change. Presenting a specific dollar figure as guaranteed-current fact would risk being wrong by the time you read this. The mechanism described above has been consistent in recent years, but the specifics need to be verified for your actual filing year — a tax professional or IRS.gov (search “Energy Efficient Home Improvement Credit”) is the reliable source for current numbers.",
+          "Keep your itemized invoice and any manufacturer certification statements for the products used, and ask your tax adviser.",
         ],
       },
     ],
     keyTakeaways: [
-      "The federal Energy Efficient Home Improvement Credit can cover a portion of qualifying insulation costs, claimed on your tax return.",
-      "It's a tax credit, not an instant rebate — it reduces taxes owed for the year the work was completed.",
-      "Keep itemized invoices and manufacturer certification documentation for your records.",
-      "Specific percentages and caps change — verify current-year details with a tax professional or IRS.gov before filing.",
+      "The federal Energy Efficient Home Improvement Credit does not apply to property placed in service after December 31, 2025.",
+      "It was a tax credit, not an instant rebate.",
+      "Utility and state rebate programs are separate and vary by location.",
     ],
     faqs: [
       {
         question: "Does spray foam insulation qualify for a federal tax credit?",
-        answer: "Insulation materials meeting relevant energy-efficiency criteria have generally qualified for the federal Energy Efficient Home Improvement Credit in recent years, but specific eligibility rules can change — verify for your filing year with a tax professional or IRS.gov.",
+        answer: "Not for new projects. The federal Energy Efficient Home Improvement Credit has ended. It does not apply to property placed in service after December 31, 2025.",
       },
       {
-        question: "Is the tax credit a rebate I get right away?",
-        answer: "No — it's a tax credit claimed on your federal return for the year the work was completed, reducing the tax you owe, not an instant discount at purchase.",
-      },
-      {
-        question: "What documentation do I need to claim it?",
-        answer: "An itemized invoice showing material costs and any manufacturer certification statements for the products used, plus proof the work was completed in the tax year you're claiming. Ask your installer for this documentation as part of the project.",
+        question: "Was the tax credit a rebate paid right away?",
+        answer: "No. It was a tax credit claimed on the federal return for the year the work was completed, not an instant discount at purchase.",
       },
     ],
   },
@@ -171,7 +160,7 @@ export const topicContent: Record<string, TopicContent> = {
     heroImage: "/images/topic-rebate-savings.jpg",
     heroImageAlt: "Attic insulation being installed for energy efficiency",
     intro: [
-      "Beyond the federal tax credit, many utility companies and state energy offices run their own rebate programs for insulation upgrades — but availability and amounts vary enormously by location and change over time. Here's how to actually find what applies to you.",
+      "Many utility companies and state energy offices run their own rebate programs for insulation upgrades — but availability and amounts vary enormously by location and change over time. Here's how to actually find what applies to you.",
     ],
     sections: [
       {
@@ -192,27 +181,16 @@ export const topicContent: Record<string, TopicContent> = {
           "Rebate program availability changes based on utility budgets and state policy — a program that existed last year may be paused or fully subscribed this year, and vice versa. The only reliable way to know what's currently available is checking directly, not assuming based on what a neighbor mentioned or what existed previously.",
         ],
       },
-      {
-        heading: "Stacking Rebates With the Federal Tax Credit",
-        paragraphs: [
-          "In many cases, a utility or state rebate can be combined with the federal tax credit for the same project, though the tax credit calculation may be based on your cost after other rebates are applied — another detail worth confirming with a tax professional when you file.",
-        ],
-      },
     ],
     keyTakeaways: [
       "Many utilities and state energy offices offer insulation rebates — check your specific utility's website for current programs.",
       "DSIRE (dsireusa.org) is a real, free federal database for finding state-level energy-efficiency incentives by ZIP code.",
       "Rebate availability changes over time — don't assume a program exists without checking directly.",
-      "Rebates and the federal tax credit can often be combined, but confirm the interaction with a tax professional.",
     ],
     faqs: [
       {
         question: "How do I find insulation rebates in my area?",
         answer: "Check your utility company's website directly (search “[your utility] insulation rebate”), and use DSIRE (dsireusa.org), the federal database of state and local energy-efficiency incentive programs searchable by ZIP code.",
-      },
-      {
-        question: "Can I combine a utility rebate with the federal tax credit?",
-        answer: "In many cases, yes, though the tax credit calculation may be based on cost after other rebates are applied. Confirm the specific interaction with a tax professional when you file.",
       },
       {
         question: "Do rebate programs change from year to year?",

@@ -25,7 +25,7 @@ export function Footer() {
               {site.businessName}
             </Link>
             <p className="mt-4 text-sm text-ink-foreground/70 leading-relaxed max-w-xs">
-              Real cost breakdowns, tax credit guidance, rebates, and financing options for spray
+              Real cost breakdowns, rebates, and financing options for spray
               foam insulation. Backed by Contractors Choice Agency.
             </p>
             <div className="mt-6 space-y-3">

@@ -11,7 +11,7 @@ const signals = [
   {
     icon: ShieldCheck,
     title: "Not Financial or Tax Advice",
-    text: "Tax credit and financing content explains mechanics honestly and points you to a professional for your specific situation.",
+    text: "Rebate and financing content explains how the programs work.",
   },
   {
     icon: Users,

@@ -11,14 +11,14 @@ import { Calculator, ShieldCheck, FileCheck } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "About Us",
-  description: `${site.businessName} explains the real cost, tax credits, rebates, and financing options for spray foam insulation, backed by Contractors Choice Agency.`,
+  description: `${site.businessName} explains the real cost, rebates, and financing options for spray foam insulation, backed by Contractors Choice Agency.`,
 };
 
 const values = [
   {
     icon: Calculator,
     title: "Real Numbers, Not a Sales Pitch",
-    text: "Cost ranges, tax credit mechanics, and financing paths explained accurately &mdash; including the parts that are less flattering.",
+    text: "Cost ranges, rebates, and financing paths explained accurately &mdash; including the parts that are less flattering.",
   },
   {
     icon: FileCheck,
@@ -47,8 +47,7 @@ export default function AboutPage() {
             <p className="mt-5 text-lg text-muted-foreground leading-relaxed">
               {site.businessName} isn&apos;t a bank or a lender &mdash; the name works the way
               &quot;food bank&quot; does, describing a resource, not a financial institution. We
-              exist because the real cost of spray foam insulation, the federal tax credit, local
-              rebate programs, and financing options are genuinely confusing, and most sites either
+              exist because the real cost of spray foam insulation, local rebate programs, and financing options are genuinely confusing, and most sites either
               oversimplify them or use them as a sales hook.
             </p>
             <p className="mt-4 text-lg text-muted-foreground leading-relaxed">

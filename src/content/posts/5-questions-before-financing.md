@@ -24,9 +24,9 @@ A monthly payment can look manageable while the total cost over the loan's full 
 
 Contractor-arranged financing is typically originated by a third-party lending partner, not the contractor themselves. Know who you're actually borrowing from, since that's who you'll be dealing with for the life of the loan, not the contractor who arranged the introduction.
 
-## 5. Does Financing Affect the Manufacturer Warranty or Tax Credit Eligibility?
+## 5. Does Financing Affect the Manufacturer Warranty?
 
-Financing the project generally doesn't affect product warranty coverage or tax credit eligibility, since those are tied to the installation and documentation, not how you paid for it — but it's a reasonable question to confirm directly with both your contractor and your tax professional, especially if the financing structure is unusual.
+Financing the project generally doesn't affect product warranty coverage, since that is tied to the installation and documentation, not how you paid for it — but it's a reasonable question to confirm directly with your contractor, especially if the financing structure is unusual.
 
 ## The Bottom Line
 

@@ -8,19 +8,19 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: `${site.businessName} — Costs, Tax Credits & Financing for Spray Foam Insulation`,
+    default: `${site.businessName} — Costs, Rebates & Financing for Spray Foam Insulation`,
     template: `%s | ${site.businessName}`,
   },
   description:
-    "Real cost breakdowns, an interactive cost calculator, the federal energy tax credit explained plainly, insulation rebates, and financing options for spray foam insulation projects.",
+    "Real cost breakdowns, an interactive cost calculator, insulation rebates, and financing options for spray foam insulation projects.",
   openGraph: {
     type: "website",
     locale: "en_US",
     url: site.url,
     siteName: site.businessName,
-    title: `${site.businessName} — Costs, Tax Credits & Financing for Spray Foam Insulation`,
+    title: `${site.businessName} — Costs, Rebates & Financing for Spray Foam Insulation`,
     description:
-      "Real cost breakdowns, a cost calculator, the federal energy tax credit explained plainly, insulation rebates, and financing options.",
+      "Real cost breakdowns, a cost calculator, insulation rebates, and financing options.",
     images: [
       {
         url: "/images/hero-planning-budget.jpg",
@@ -32,9 +32,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `${site.businessName} — Costs, Credits & Financing`,
+    title: `${site.businessName} — Costs, Rebates & Financing`,
     description:
-      "Real cost breakdowns, a cost calculator, the federal energy tax credit explained plainly, insulation rebates, and financing options.",
+      "Real cost breakdowns, a cost calculator, insulation rebates, and financing options.",
     images: ["/images/hero-planning-budget.jpg"],
   },
   robots: {
@@ -49,7 +49,7 @@ const orgSchema = {
   "@type": "Organization",
   name: site.businessName,
   description:
-    "A resource hub covering the real cost, tax credits, rebates, and financing options for spray foam insulation projects — connecting homeowners to independent installers. Backed by Contractors Choice Agency. Not a financial institution.",
+    "A resource hub covering the real cost, rebates, and financing options for spray foam insulation projects — connecting homeowners to independent installers. Backed by Contractors Choice Agency. Not a financial institution.",
   url: site.url,
   address: {
     "@type": "PostalAddress",

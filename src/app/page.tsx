@@ -19,7 +19,7 @@ const homeFAQs = [
   {
     question: "Does spray foam insulation qualify for a federal tax credit?",
     answer:
-      "Insulation materials meeting relevant energy-efficiency criteria have generally qualified for the federal Energy Efficient Home Improvement Credit in recent years, but specific eligibility rules can change — verify for your filing year with a tax professional or IRS.gov.",
+      "Not for new projects. The federal Energy Efficient Home Improvement Credit has ended. It does not apply to property placed in service after December 31, 2025.",
   },
   {
     question: "How do I find insulation rebates in my area?",
@@ -49,8 +49,8 @@ export default function HomePage() {
       <Navbar businessName={site.businessName} />
 
       <Hero
-        title="Real Numbers on Spray Foam Cost, Credits & Financing"
-        subtitle="What a spray foam insulation project actually costs, what the federal tax credit and local rebates cover, and how homeowners actually pay for it — explained honestly, backed by Contractors Choice Agency's 20+ years of contractor experience."
+        title="Real Numbers on Spray Foam Cost, Rebates & Financing"
+        subtitle="What a spray foam insulation project actually costs, what local rebates cover, and how homeowners actually pay for it — explained honestly, backed by Contractors Choice Agency's 20+ years of contractor experience."
         image="/images/hero-planning-budget.jpg"
         imageAlt="A homeowner and contractor reviewing a project budget together"
       />

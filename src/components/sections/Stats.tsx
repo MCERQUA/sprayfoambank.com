@@ -2,7 +2,7 @@ import { FadeIn } from "@/components/animations/FadeIn";
 
 const stats = [
   { value: "20+", label: "Years of Combined Contractor-Side Experience" },
-  { value: "6", label: "Honest Guides to Cost, Credits & Financing" },
+  { value: "6", label: "Honest Guides to Cost, Rebates & Financing" },
   { value: "50", label: "States Covered by the Installer Network" },
   { value: "100%", label: "Free, No-Obligation Quotes" },
 ];

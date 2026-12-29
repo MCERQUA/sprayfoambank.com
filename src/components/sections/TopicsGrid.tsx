@@ -21,7 +21,7 @@ export function TopicsGrid() {
         <FadeIn className="text-center max-w-2xl mx-auto mb-16">
           <p className="text-sm font-semibold text-primary uppercase tracking-wider mb-3">The Money Side</p>
           <h2 className="text-3xl md:text-5xl font-heading font-bold">
-            Real Numbers on Cost, Credits & Financing
+            Real Numbers on Cost, Rebates & Financing
           </h2>
           <p className="mt-4 text-lg text-muted-foreground">
             Six honest guides to what a spray foam project actually costs, what you might get back,

@@ -12,7 +12,7 @@ import { site, topics } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Topics",
   description:
-    "Honest guides to spray foam insulation cost, the federal tax credit, rebates, and financing options — plus an interactive cost calculator.",
+    "Honest guides to spray foam insulation cost, rebates, and financing options — plus an interactive cost calculator.",
 };
 
 const topicImages: Record<string, string> = {

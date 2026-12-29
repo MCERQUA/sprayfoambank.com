@@ -76,7 +76,7 @@ export function ContactForm() {
             <p className="text-sm font-semibold text-primary uppercase tracking-wider mb-3">Contact Us</p>
             <h2 className="text-3xl md:text-5xl font-heading font-bold">Questions About Cost or Financing?</h2>
             <p className="mt-4 text-lg text-muted-foreground leading-relaxed">
-              Send a question about cost, tax credits, rebates, or financing. Ready for a real
+              Send a question about cost, rebates, or financing. Ready for a real
               number?{" "}
               <a href="/get-a-quote" className="text-primary underline underline-offset-2">
                 Get a free quote

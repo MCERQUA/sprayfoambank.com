@@ -10,7 +10,7 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Blog",
-  description: "Deeper dives on spray foam cost, tax credits, and financing.",
+  description: "Deeper dives on spray foam cost, rebates, and financing.",
 };
 
 export default function BlogPage() {
@@ -25,7 +25,7 @@ export default function BlogPage() {
           <FadeIn>
             <h1 className="text-4xl md:text-6xl font-heading font-bold">Deeper Dives</h1>
             <p className="mt-4 text-lg text-muted-foreground">
-              More detail on cost, tax credits, and how to pay for a spray foam project.
+              More detail on cost and how to pay for a spray foam project.
             </p>
           </FadeIn>
         </div>

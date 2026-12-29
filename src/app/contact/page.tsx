@@ -7,7 +7,7 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Contact Us",
-  description: `Contact ${site.businessName} with questions about spray foam insulation cost, tax credits, rebates, or financing.`,
+  description: `Contact ${site.businessName} with questions about spray foam insulation cost, rebates, or financing.`,
 };
 
 export default function ContactPage() {
@@ -19,7 +19,7 @@ export default function ContactPage() {
           <FadeIn>
             <h1 className="text-4xl md:text-6xl font-heading font-bold">Get in Touch</h1>
             <p className="mt-4 text-lg text-muted-foreground">
-              Questions about cost, tax credits, rebates, or financing? We&apos;ll respond within
+              Questions about cost, rebates, or financing? We&apos;ll respond within
               one business day.
             </p>
           </FadeIn>

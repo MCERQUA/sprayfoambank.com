@@ -1,6 +1,6 @@
 export const site = {
   businessName: "Spray Foam Bank",
-  tagline: "Your Resource for Spray Foam Insulation Costs, Credits & Financing",
+  tagline: "Your Resource for Spray Foam Insulation Costs, Rebates & Financing",
   domain: "sprayfoambank.com",
   url: "https://www.sprayfoambank.com",
   address: {
@@ -34,9 +34,9 @@ export const topics: Topic[] = [
   },
   {
     slug: "energy-tax-credit",
-    name: "The Energy Efficient Home Improvement Tax Credit, Explained",
+    name: "The Federal Insulation Tax Credit Has Ended",
     shortName: "Tax Credit",
-    summary: "How the federal tax credit for insulation actually works, explained plainly — not tax advice.",
+    summary: "The Energy Efficient Home Improvement Credit does not apply after December 31, 2025.",
   },
   {
     slug: "insulation-rebates",

@@ -6,12 +6,12 @@ const points = [
   {
     icon: Calculator,
     title: "Real Numbers, Not a Sales Pitch",
-    text: "Cost ranges, tax credit mechanics, and financing paths explained accurately &mdash; including the parts that are less flattering.",
+    text: "Cost ranges, rebates, and financing paths explained accurately &mdash; including the parts that are less flattering.",
   },
   {
     icon: FileCheck,
     title: "Not Financial or Tax Advice",
-    text: "We explain how programs work in plain language and always point you to a tax professional or IRS.gov for your specific situation.",
+    text: "We explain how programs work in plain language.",
   },
   {
     icon: ShieldCheck,
