@@ -28,4 +28,4 @@ A quote significantly below the range you're seeing elsewhere for the same speci
 
 Ask specifically: what thickness are you targeting, how will you verify it was achieved, what's included in prep work, and what does the written warranty cover. A contractor who answers these specifically and confidently is demonstrating the same rigor you'd want from anyone handling a five-figure home investment.
 
-[Learn the real cost breakdown](/topics/spray-foam-insulation-cost) to know what a fair quote should look like, or [get a free quote](/get-a-quote) from a vetted installer who itemizes properly.
+[Learn the real cost breakdown](/topics/spray-foam-insulation-cost) to know what a fair quote should look like, or [get a free quote](/get-a-quote) from an independent installer.

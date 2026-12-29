@@ -28,7 +28,7 @@ export default function PrivacyPage() {
             <h2>How We Use Your Information</h2>
             <p>
               We use the information you submit to respond to your inquiry and, if requested, match
-              you with a vetted installer from CCA&apos;s network. We do not sell your personal
+              you with an independent installer from CCA&apos;s network. We do not sell your personal
               information to third parties.
             </p>
             <h2>Contact</h2>

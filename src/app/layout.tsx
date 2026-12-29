@@ -49,7 +49,7 @@ const orgSchema = {
   "@type": "Organization",
   name: site.businessName,
   description:
-    "A resource hub covering the real cost, tax credits, rebates, and financing options for spray foam insulation projects — connecting homeowners to vetted installers. Backed by Contractors Choice Agency. Not a financial institution.",
+    "A resource hub covering the real cost, tax credits, rebates, and financing options for spray foam insulation projects — connecting homeowners to independent installers. Backed by Contractors Choice Agency. Not a financial institution.",
   url: site.url,
   address: {
     "@type": "PostalAddress",

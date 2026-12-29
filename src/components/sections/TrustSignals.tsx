@@ -16,7 +16,7 @@ const signals = [
   {
     icon: Users,
     title: "Free Quotes, No Obligation",
-    text: "Get connected to a vetted installer from CCA's network at no cost, with no obligation to move forward.",
+    text: "Get connected to an independent installer from CCA's network at no cost, with no obligation to move forward.",
   },
   {
     icon: MapPin,

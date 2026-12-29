@@ -20,7 +20,7 @@ const steps = [
   {
     number: "04",
     title: "Get a Free, Written Quote",
-    text: "When you're ready, we connect you with a vetted installer from CCA's network &mdash; free, no obligation.",
+    text: "When you're ready, we connect you with an independent installer from CCA's network &mdash; free, no obligation.",
   },
 ];
 

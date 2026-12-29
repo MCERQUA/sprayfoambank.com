@@ -15,7 +15,7 @@ interface CTAProps {
 
 export function CTA({
   title = "Ready to See a Real Number for Your Project?",
-  description = "Get a free, written quote from a vetted installer in CCA's network — no obligation, no pressure.",
+  description = "Get a free, written quote from an independent installer in CCA's network — no obligation, no pressure.",
   primaryCTA = "Get a Free Quote",
   primaryHref = "/get-a-quote",
 }: CTAProps) {

@@ -8,11 +8,11 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Get a Free Quote",
-  description: `Request a free, no-obligation quote from a vetted spray foam installer in CCA's network.`,
+  description: `Request a free, no-obligation quote from an independent spray foam installer in CCA's network.`,
 };
 
 const steps = [
-  "We match your project to an insured, vetted installer in CCA's network near you.",
+  "We match your project to an independent installer in CCA's network near you.",
   "You get a call within one business day to schedule a free on-site walkthrough.",
   "You receive a written, itemized quote — a real number, not an estimate range.",
 ];

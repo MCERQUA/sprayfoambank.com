@@ -53,8 +53,8 @@ export default function AboutPage() {
             </p>
             <p className="mt-4 text-lg text-muted-foreground leading-relaxed">
               We're backed by Contractors Choice Agency, bringing over 20 years of former-contractor
-              experience to every guide. When you're ready for a real number, we connect you with a
-              vetted installer from CCA's network &mdash; free, with no obligation.
+              experience to every guide. When you're ready for a real number, we connect you with an independent
+              installer from CCA's network &mdash; free, with no obligation.
             </p>
           </FadeIn>
           <FadeIn direction="right" delay={0.15}>
@@ -93,7 +93,7 @@ export default function AboutPage() {
           <FadeIn>
             <h2 className="text-3xl md:text-5xl font-heading font-bold">Serving Homeowners Nationwide</h2>
             <p className="mt-4 text-lg text-muted-foreground">
-              CCA's certified installer network reaches homeowners across the country &mdash; the
+              CCA's independent installer network reaches homeowners across the country &mdash; the
               fastest way to get matched is a free quote request.
             </p>
           </FadeIn>
