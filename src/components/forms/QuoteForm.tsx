@@ -66,7 +66,7 @@ export function QuoteForm() {
             <h2 className="text-3xl font-heading font-bold">Request Received</h2>
             <p className="mt-4 text-lg text-muted-foreground">
               We&apos;ll match you with an independent installer from CCA&apos;s network and follow up
-              within one business day.
+              with you.
             </p>
           </FadeIn>
         </div>

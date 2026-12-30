@@ -60,7 +60,7 @@ export function ContactForm() {
             <CheckCircle className="w-16 h-16 text-primary mx-auto mb-6" />
             <h2 className="text-3xl font-heading font-bold">Thank You!</h2>
             <p className="mt-4 text-lg text-muted-foreground">
-              We&apos;ve received your message and will get back to you within one business day.
+              We&apos;ve received your message and will get back to you.
             </p>
           </FadeIn>
         </div>

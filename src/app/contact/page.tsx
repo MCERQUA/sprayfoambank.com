@@ -19,8 +19,8 @@ export default function ContactPage() {
           <FadeIn>
             <h1 className="text-4xl md:text-6xl font-heading font-bold">Get in Touch</h1>
             <p className="mt-4 text-lg text-muted-foreground">
-              Questions about cost, rebates, or financing? We&apos;ll respond within
-              one business day.
+              Questions about cost, rebates, or financing? Send us a message
+              and we&apos;ll get back to you.
             </p>
           </FadeIn>
         </div>

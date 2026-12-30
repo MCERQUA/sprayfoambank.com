@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 
 const steps = [
   "We match your project to an independent installer in CCA's network near you.",
-  "You get a call within one business day to schedule a free on-site walkthrough.",
+  "You get a call to schedule a free on-site walkthrough.",
   "You receive a written, itemized quote — a real number, not an estimate range.",
 ];
 
