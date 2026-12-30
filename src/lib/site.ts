@@ -35,7 +35,7 @@ export const topics: Topic[] = [
   {
     slug: "energy-tax-credit",
     name: "The Federal Insulation Tax Credit Has Ended",
-    shortName: "Tax Credit",
+    shortName: "Ended Tax Credit",
     summary: "The Energy Efficient Home Improvement Credit does not apply after December 31, 2025.",
   },
   {
